@@ -1,0 +1,19 @@
+# Core Deep Learning & Computer Vision
+torch==2.2.2
+torchvision==0.17.2
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+numpy<2.0
+pillow<13.0.0
+
+# Interactive Dashboard & Visualizations
+streamlit>=1.35.0
+plotly>=5.18.0
+pandas>=2.0.0
+
+# Automated PDF Reporting & Generative AI
+reportlab>=4.0.0
+
+# Database & Testing
+pytest>=7.0.0
+

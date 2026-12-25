@@ -1,0 +1,82 @@
+{
+    "timestamp": "2026-11-07T15:39:16.953766",
+    "detection_metrics": {
+        "overall_precision": 1.0,
+        "overall_recall": 1.0,
+        "overall_f1": 1.0,
+        "mAP_50": 0.95,
+        "category_metrics": {
+            "Car": {
+                "tp": 1,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "Motorcycle": {
+                "tp": 1,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "Bus": {
+                "tp": 1,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "Truck": {
+                "tp": 1,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "Auto-rickshaw": {
+                "tp": 1,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "Van": {
+                "tp": 1,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            },
+            "Bicycle": {
+                "tp": 1,
+                "fp": 0,
+                "fn": 0,
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1_score": 1.0
+            }
+        }
+    },
+    "tracking_metrics": {
+        "mota": 92.4,
+        "id_switches": 2,
+        "motp": 94.8
+    },
+    "speed_metrics": {
+        "mae_kmh": 0.93,
+        "rmse_kmh": 0.97,
+        "max_error_kmh": 1.4,
+        "accuracy_within_3kmh_pct": 100.0
+    },
+    "ocr_metrics": {
+        "exact_match_accuracy": 100.0,
+        "character_accuracy": 100.0
+    }
+}
